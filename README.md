@@ -1,16 +1,20 @@
+
 # 📒 Contact Book | Python Application
 
-\<p align="center">
-&#x20; \<strong>A Simple, Efficient & User-Friendly Contact Management System\</strong>
-\</p>
+<p align="center">
+  <strong>A Simple, Efficient & User-Friendly Contact Management System</strong>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white](https://img.shields.io/badge/Python-3.x-blue?logo=python\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Project-Contact%20Book-green](https://img.shields.io/badge/Project-Contact%20Book-green)" />
-&#x20; \<img src="[https://img.shields.io/badge/Storage-JSON-orange](https://img.shields.io/badge/Storage-JSON-orange)" />
-&#x20; \<img src="[https://img.shields.io/badge/Internship-CodSoft-purple](https://img.shields.io/badge/Internship-CodSoft-purple)" />
-&#x20; \<img src="[https://img.shields.io/badge/Status-Completed-success](https://img.shields.io/badge/Status-Completed-success)" />
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Project-Contact%20Book-green" />
+  <img src="https://img.shields.io/badge/Storage-JSON-orange" />
+  <img src="https://img.shields.io/badge/Internship-CodSoft-purple" />
+  <img src="https://img.shields.io/badge/Status-Completed-success" />
+</p>
+
+---
+
 
 ---
 
